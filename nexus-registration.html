@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Registration</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+        href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ===============================
+         Animated Background
+    ================================ -->
+
+    <div class="bg-animation">
+
+        <div class="gradient-circle circle1"></div>
+
+        <div class="gradient-circle circle2"></div>
+
+        <div class="gradient-circle circle3"></div>
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <!-- ===============================
+         Registration Container
+    ================================ -->
+
+    <div class="container">
+
+        <!-- Logo -->
+
+        <div class="logo">
+
+            <i class="fa-solid fa-user"></i>
+
+        </div>
+
+        <!-- Heading -->
+
+        <h1>Registration</h1>
+
+        <p class="subtitle">
+
+            Create your account to continue
+
+        </p>
+
+        <!-- Registration Form -->
+
+        <form id="registerForm"
+            class="register-form">
+
+            <!-- ===============================
+                 Profile Upload
+            ================================ -->
+
+            <div class="profile-upload">
+
+                <label for="profileImage">
+
+                    <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png"
+                        id="preview"
+                        alt="Profile">
+
+                </label>
+
+                <input
+                    type="file"
+                    id="profileImage"
+                    accept="image/*"
+                    hidden>
+
+            </div>
+
+            <!-- ===============================
+                 Full Name
+            ================================ -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                    type="text"
+                    id="fullname"
+                    autocomplete="name"
+                    required>
+
+                <label>Full Name</label>
+
+            </div>
+
+            <!-- ===============================
+                 Username
+            ================================ -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-id-card"></i>
+
+                <input
+                    type="text"
+                    id="username"
+                    autocomplete="username"
+                    required>
+
+                <label>Username</label>
+
+                <small id="userMessage"></small>
+
+            </div>
+
+            <!-- ===============================
+                 Email
+            ================================ -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                    type="email"
+                    id="email"
+                    autocomplete="email"
+                    required>
+
+                <label>Email</label>
+
+            </div>
+                        <!-- ===============================
+                 Phone Number
+            ================================ -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    maxlength="10"
+                    pattern="[0-9]{10}"
+                    autocomplete="tel"
+                    required>
+
+                <label>Phone Number</label>
+
+            </div>
+
+            <!-- ===============================
+                 Course
+            ================================ -->
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <select id="course" required>
+
+                    <option value="" selected disabled>
+
+                        Select Course
+
+                    </option>
+
+                    <option>BCA</option>
+                    <option>BBA</option>
+                    <option>B.Com</option>
+                    <option>B.Sc</option>
+                    <option>B.Tech</option>
+                    <option>BA</option>
+                    <option>B.Ed</option>
+                    <option>B.Pharm</option>
+                    <option>LLB</option>
+                    <option>MBBS</option>
+                    <option>BDS</option>
+                    <option>Diploma</option>
+                    <option>MCA</option>
+                    <option>MBA</option>
+                    <option>M.Com</option>
+                    <option>M.Sc</option>
+                    <option>M.Tech</option>
+                    <option>Ph.D</option>
+                    <option>Other</option>
+
+                </select>
+
+            </div>
+
+            <!-- ===============================
+                 Gender
+            ================================ -->
+
+            <div class="gender-group">
+
+                <span class="gender-title">
+
+                    Gender
+
+                </span>
+
+                <div class="gender">
+
+                    <label class="gender-option">
+
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Male"
+                            required>
+
+                        <span>Male</span>
+
+                    </label>
+
+                    <label class="gender-option">
+
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Female">
+
+                        <span>Female</span>
+
+                    </label>
+
+                    <label class="gender-option">
+
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Other">
+
+                        <span>Other</span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- ===============================
+                 Password
+            ================================ -->
+
+            <div class="input-box password-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="password"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required>
+
+                <label>Password</label>
+
+                <span id="togglePassword">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                </span>
+
+            </div>
+
+            <!-- ===============================
+                 Password Strength
+            ================================ -->
+
+            <div class="strength">
+
+                <div id="strengthBar"></div>
+
+            </div>
+
+            <!-- ===============================
+                 Register Button
+            ================================ -->
+
+            <button
+                type="submit"
+                id="registerBtn">
+
+                <span>Register</span>
+
+            </button>
+
+        </form>
+                <!-- ===============================
+             Loading Animation
+        ================================ -->
+
+        <div
+            class="loader"
+            id="loader">
+
+            <div class="spinner"></div>
+
+            <p>Please wait...</p>
+
+        </div>
+
+        <!-- ===============================
+             Success Popup
+        ================================ -->
+
+        <div
+            class="success-popup"
+            id="successPopup">
+
+            <div class="popup-icon">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+            <h2>
+
+                Registration Successful!
+
+            </h2>
+
+            <p>
+
+                Your account has been created successfully.
+
+            </p>
+
+            <button
+                type="button"
+                id="closePopup">
+
+                Continue
+
+            </button>
+
+        </div>
+
+        <!-- ===============================
+             Footer
+        ================================ -->
+
+        <div class="footer">
+
+            <p>
+
+                Already have an account?
+
+                <a href="#">
+
+                    Login
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ===============================
+         JavaScript
+    ================================ -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
